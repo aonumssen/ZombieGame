@@ -1,0 +1,117 @@
+{
+  "assumptions": [
+    "Discrete 50 by 50 world; Manhattan distance; fixed ticks, not elapsed seconds.",
+    "Civilians are stationary; zombies pursue nearest active civilian or player with ID tie breaking.",
+    "One shot per tick, range six; one group damage of 25 per tick; contact adds 35 infection.",
+    "Rescue precedes civilian infection; player death precedes level clearance.",
+    "A conversion has a new zombie ID linked by an event; newly converted sources activate next tick.",
+    "This headless demonstration is separate from the existing real time Tkinter campaign."
+  ],
+  "project": "Outbreak Last Light",
+  "requirements": [
+    {
+      "checks": [
+        "T01",
+        "T11"
+      ],
+      "id": "R01",
+      "text": "Clear eight civilians per level and win only after Level 10"
+    },
+    {
+      "checks": [
+        "T02"
+      ],
+      "id": "R02",
+      "text": "Strictly increase zombie count and never slow reinforcements"
+    },
+    {
+      "checks": [
+        "T03",
+        "T13"
+      ],
+      "id": "R03",
+      "text": "Each civilian can be rescued only once"
+    },
+    {
+      "checks": [
+        "T04"
+      ],
+      "id": "R04",
+      "text": "Loss takes precedence over simultaneous final rescue"
+    },
+    {
+      "checks": [
+        "T05"
+      ],
+      "id": "R05",
+      "text": "Rescue precedes infection for the same civilian in a tick"
+    },
+    {
+      "checks": [
+        "T06",
+        "T13"
+      ],
+      "id": "R06",
+      "text": "Convert infected civilians once and conserve population accounting"
+    },
+    {
+      "checks": [
+        "T07"
+      ],
+      "id": "R07",
+      "text": "Shots remove at most one zombie within range"
+    },
+    {
+      "checks": [
+        "T08"
+      ],
+      "id": "R08",
+      "text": "Serial and threaded backends produce equal state and event order"
+    },
+    {
+      "checks": [
+        "T09"
+      ],
+      "id": "R09",
+      "text": "Failed work cannot partially commit a tick"
+    },
+    {
+      "checks": [
+        "T10"
+      ],
+      "id": "R10",
+      "text": "Checkpoints preserve deterministic continuation"
+    },
+    {
+      "checks": [
+        "T12"
+      ],
+      "id": "R11",
+      "text": "Stop when the rescue goal is impossible"
+    },
+    {
+      "checks": [
+        "G01",
+        "G02",
+        "G03",
+        "G04",
+        "G05",
+        "G06",
+        "G07"
+      ],
+      "id": "R12",
+      "text": "Use consistent named types and valid event participants"
+    },
+    {
+      "checks": [
+        "C02",
+        "C08",
+        "L01",
+        "L02",
+        "L03"
+      ],
+      "id": "R13",
+      "text": "No release without versioned ontology and complete traceability"
+    }
+  ]
+}

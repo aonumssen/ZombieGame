@@ -1,0 +1,117 @@
+{
+  "attempts": [
+    {
+      "accepted": true,
+      "candidate_file": "accepted.json",
+      "candidate_sha256": "c079011e907b5bf4f2a6d9aaefc07112231dd32799d5411879087c9ce5288eeb",
+      "impact": {
+        "changed_policy_fields": [],
+        "required_tests": [
+          "T01",
+          "T02",
+          "T03",
+          "T04",
+          "T05",
+          "T06",
+          "T07",
+          "T08",
+          "T09",
+          "T10",
+          "T11",
+          "T12",
+          "T13"
+        ]
+      },
+      "number": 1,
+      "static_errors": [],
+      "tests": [
+        {
+          "id": "T01",
+          "name": "ten level campaign",
+          "passed": true
+        },
+        {
+          "id": "T02",
+          "name": "increasing difficulty",
+          "passed": true
+        },
+        {
+          "id": "T03",
+          "name": "rescue exactly once",
+          "passed": true
+        },
+        {
+          "id": "T04",
+          "name": "loss precedence",
+          "passed": true
+        },
+        {
+          "id": "T05",
+          "name": "rescue priority",
+          "passed": true
+        },
+        {
+          "id": "T06",
+          "name": "infection conversion",
+          "passed": true
+        },
+        {
+          "id": "T07",
+          "name": "shoot range and accounting",
+          "passed": true
+        },
+        {
+          "id": "T08",
+          "name": "serial threaded replay",
+          "passed": true
+        },
+        {
+          "id": "T09",
+          "name": "failure atomicity",
+          "passed": true
+        },
+        {
+          "id": "T10",
+          "name": "checkpoint continuation",
+          "passed": true
+        },
+        {
+          "id": "T11",
+          "name": "terminal freeze",
+          "passed": true
+        },
+        {
+          "id": "T12",
+          "name": "impossible rescue loss",
+          "passed": true
+        },
+        {
+          "id": "T13",
+          "name": "50 seeded invariant runs",
+          "passed": true
+        }
+      ]
+    }
+  ],
+  "finished_utc": "2026-11-29T00:24:55.446869+00:00",
+  "ontology_sha256": "a2055b88401699d7a3b2923f60310f8b7a058710f4fb915bc58f6526bd185a42",
+  "release_sha256": "ce1a082d1803c9f07490b8de1f2c16f3198568158a61abde1ead12b6df8a5477",
+  "released": true,
+  "requirements_sha256": "3e00b4679a14c1236b3687ebe62a6ea8a290b9373b554ed40d40e92f023a213e",
+  "retry_budget": 3,
+  "started_utc": "2026-11-29T00:24:55.318551+00:00",
+  "steps": [
+    "capture requirements",
+    "resolve competency questions",
+    "propose ontology",
+    "validate and verify frozen ontology",
+    "validate requirement traceability",
+    "compile grounded prompt",
+    "ingest AI proposal",
+    "check structure and ontology",
+    "execute behavioral checks",
+    "return feedback and bound retries",
+    "analyze change impact",
+    "publish accepted artifact and evidence"
+  ]
+}

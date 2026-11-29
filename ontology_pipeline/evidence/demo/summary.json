@@ -1,0 +1,57 @@
+{
+  "additional_model_calls": 0,
+  "escaped": {
+    "escapes_behavior_only": 4,
+    "escapes_full": 0,
+    "escapes_no_gates": 9,
+    "escapes_static_only": 4
+  },
+  "gameplay": {
+    "converted": 1,
+    "event_count": 3,
+    "killed": 1,
+    "rescued": 1,
+    "zombies": 3
+  },
+  "local_validation_ms": [
+    126.094,
+    125.672,
+    126.411
+  ],
+  "mutants": 9,
+  "platform": "macOS-26.1-arm64-arm-64bit-Mach-O",
+  "python": "3.15.0",
+  "runs": {
+    "01_accepted": {
+      "attempts": 1,
+      "release_sha256": "ce1a082d1803c9f07490b8de1f2c16f3198568158a61abde1ead12b6df8a5477",
+      "released": true
+    },
+    "02_semantic_repair": {
+      "attempts": 2,
+      "release_sha256": "7a794817f79355cc6338c5a54dfe2efd0a33b9fe61a57ed17f6857e3f4596e77",
+      "released": true
+    },
+    "03_behavior_repair": {
+      "attempts": 2,
+      "release_sha256": "7a794817f79355cc6338c5a54dfe2efd0a33b9fe61a57ed17f6857e3f4596e77",
+      "released": true
+    },
+    "04_harder_change": {
+      "attempts": 1,
+      "release_sha256": "25c68c532d62d7e0fe19cb1e5f28450551295b11566201cfeeb0bdf43c6ab97d",
+      "released": true
+    },
+    "05_retry_exhausted": {
+      "attempts": 3,
+      "release_sha256": null,
+      "released": false
+    },
+    "06_ontology_drift": {
+      "errors": [
+        "L01 ontology hash differs from reviewed baseline"
+      ],
+      "released": false
+    }
+  }
+}

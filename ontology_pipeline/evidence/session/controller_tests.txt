@@ -1,0 +1,19 @@
+COMMAND: python3 -m unittest discover -s ontology_pipeline/tests -v
+EXIT STATUS: 0
+test_accepted_candidate_meets_trusted_behavior (test_controller.ControllerTests.test_accepted_candidate_meets_trusted_behavior) ... ok
+test_behavior_catches_structurally_valid_early_win (test_controller.ControllerTests.test_behavior_catches_structurally_valid_early_win) ... ok
+test_disjoint_instances_are_rejected (test_controller.ControllerTests.test_disjoint_instances_are_rejected) ... ok
+test_failed_change_preserves_release (test_controller.ControllerTests.test_failed_change_preserves_release) ... ok
+test_inheritance_inference_and_unsatisfiable_class (test_controller.ControllerTests.test_inheritance_inference_and_unsatisfiable_class) ... ok
+test_missing_reference_and_cardinality (test_controller.ControllerTests.test_missing_reference_and_cardinality) ... ok
+test_prior_tick_conversions_can_infect_next_tick (test_controller.ControllerTests.test_prior_tick_conversions_can_infect_next_tick) ... ok
+test_reject_and_repair (test_controller.ControllerTests.test_reject_and_repair) ... ok
+test_retry_budget_stops_before_valid_fourth_attempt (test_controller.ControllerTests.test_retry_budget_stops_before_valid_fourth_attempt) ... ok
+test_schema_rejects_boolean_integer_and_untrusted_fields (test_controller.ControllerTests.test_schema_rejects_boolean_integer_and_untrusted_fields) ... ok
+test_serial_threads_rollback_and_checkpoint_suite (test_controller.ControllerTests.test_serial_threads_rollback_and_checkpoint_suite) ... ok
+test_unreviewed_ontology_change_is_blocked (test_controller.ControllerTests.test_unreviewed_ontology_change_is_blocked) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.786s
+
+OK

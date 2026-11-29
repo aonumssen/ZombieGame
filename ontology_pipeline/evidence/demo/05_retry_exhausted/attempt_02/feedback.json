@@ -1,0 +1,13 @@
+{
+  "accepted": false,
+  "candidate_file": "unknown_class.json",
+  "candidate_sha256": "1b0a7eaf0e65a1164b3422813654412a59697a3e72fde38aae5bf7d840cec73a",
+  "number": 2,
+  "static_errors": [
+    "G01 c01: unknown or missing class",
+    "G05 infection_example: invalid range or missing node c01",
+    "G07 infection_example: target requires Civilian",
+    "G05 rescue_example: invalid range or missing node c01",
+    "G07 rescue_example: target requires Civilian"
+  ]
+}

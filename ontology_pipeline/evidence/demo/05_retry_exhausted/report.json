@@ -1,0 +1,55 @@
+{
+  "attempts": [
+    {
+      "accepted": false,
+      "candidate_file": "wrong_target.json",
+      "candidate_sha256": "8f01d292d24ec889e4e4d6b1e9a9fd2d66f13efdb288e80442e3cab037216d52",
+      "number": 1,
+      "static_errors": [
+        "G07 rescue_example: target requires Civilian"
+      ]
+    },
+    {
+      "accepted": false,
+      "candidate_file": "unknown_class.json",
+      "candidate_sha256": "1b0a7eaf0e65a1164b3422813654412a59697a3e72fde38aae5bf7d840cec73a",
+      "number": 2,
+      "static_errors": [
+        "G01 c01: unknown or missing class",
+        "G05 infection_example: invalid range or missing node c01",
+        "G07 infection_example: target requires Civilian",
+        "G05 rescue_example: invalid range or missing node c01",
+        "G07 rescue_example: target requires Civilian"
+      ]
+    },
+    {
+      "accepted": false,
+      "candidate_file": "missing_participant.json",
+      "candidate_sha256": "9bbeeb5c6cefeb532e4d3648358d1571049724ded50d77b9b2ab6f650f601bb7",
+      "number": 3,
+      "static_errors": [
+        "G06 rescue_example: target requires exactly one participant"
+      ]
+    }
+  ],
+  "finished_utc": "2026-11-29T00:24:56.119583+00:00",
+  "ontology_sha256": "a2055b88401699d7a3b2923f60310f8b7a058710f4fb915bc58f6526bd185a42",
+  "released": false,
+  "requirements_sha256": "3e00b4679a14c1236b3687ebe62a6ea8a290b9373b554ed40d40e92f023a213e",
+  "retry_budget": 3,
+  "started_utc": "2026-11-29T00:24:56.118102+00:00",
+  "steps": [
+    "capture requirements",
+    "resolve competency questions",
+    "propose ontology",
+    "validate and verify frozen ontology",
+    "validate requirement traceability",
+    "compile grounded prompt",
+    "ingest AI proposal",
+    "check structure and ontology",
+    "execute behavioral checks",
+    "return feedback and bound retries",
+    "analyze change impact",
+    "publish accepted artifact and evidence"
+  ]
+}

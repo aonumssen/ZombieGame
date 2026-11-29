@@ -1,0 +1,94 @@
+{
+  "accepted": true,
+  "candidate_file": "harder.json",
+  "candidate_sha256": "2ee1f68a13a35f50949c80bb4ecef4c78b5f9823ea1b3898b8ac206da507c56e",
+  "impact": {
+    "changed_policy_fields": [
+      "levels"
+    ],
+    "required_tests": [
+      "T01",
+      "T02",
+      "T03",
+      "T04",
+      "T05",
+      "T06",
+      "T07",
+      "T08",
+      "T09",
+      "T10",
+      "T11",
+      "T12",
+      "T13"
+    ]
+  },
+  "number": 1,
+  "static_errors": [],
+  "tests": [
+    {
+      "id": "T01",
+      "name": "ten level campaign",
+      "passed": true
+    },
+    {
+      "id": "T02",
+      "name": "increasing difficulty",
+      "passed": true
+    },
+    {
+      "id": "T03",
+      "name": "rescue exactly once",
+      "passed": true
+    },
+    {
+      "id": "T04",
+      "name": "loss precedence",
+      "passed": true
+    },
+    {
+      "id": "T05",
+      "name": "rescue priority",
+      "passed": true
+    },
+    {
+      "id": "T06",
+      "name": "infection conversion",
+      "passed": true
+    },
+    {
+      "id": "T07",
+      "name": "shoot range and accounting",
+      "passed": true
+    },
+    {
+      "id": "T08",
+      "name": "serial threaded replay",
+      "passed": true
+    },
+    {
+      "id": "T09",
+      "name": "failure atomicity",
+      "passed": true
+    },
+    {
+      "id": "T10",
+      "name": "checkpoint continuation",
+      "passed": true
+    },
+    {
+      "id": "T11",
+      "name": "terminal freeze",
+      "passed": true
+    },
+    {
+      "id": "T12",
+      "name": "impossible rescue loss",
+      "passed": true
+    },
+    {
+      "id": "T13",
+      "name": "50 seeded invariant runs",
+      "passed": true
+    }
+  ]
+}

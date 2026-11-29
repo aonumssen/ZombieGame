@@ -1,0 +1,38 @@
+{
+  "additional_subscription_required": false,
+  "change_impact": {
+    "field": "policy.levels[*].zombies",
+    "formula": "3 + 3 * (level - 1)",
+    "requirement": "R02"
+  },
+  "external_model_api_calls": 0,
+  "limitations": [
+    "Not separate blind model trials.",
+    "Injected mutants are controlled faults, not observed naive AI error rates.",
+    "No token, cost, or model latency measurements are available."
+  ],
+  "major_prompts": {
+    "01_requirements.txt": "You are the requirements analyst for Outbreak Last Light. Convert the assignment and existing game behavior into numbered requirements and competency questions. Preserve ten levels, eight rescues per level, increasing zombie counts, survival required for victory, infection conversion, storage separation, and deterministic event processing. Identify every ambiguous ordering rule. Return requirements, explicit assumptions, acceptance criteria, and unresolved questions. Do not write code. Flag a change to an approved rule as a change request.\n",
+    "02_ontology.txt": "You are the ontology designer. Given requirements.json and the current approved ontology, propose a versioned ontology with named classes, subclass relationships, disjoint classes, object properties with domains and ranges, event participant cardinalities, campaign rules, and competency questions. Include Agent, Human, Player, Civilian, Zombie, Event, RescueEvent, InfectionEvent, ShotEvent, Level, and Campaign. A player rescues a civilian; a zombie infects a civilian; a player shoots a zombie. Player and Civilian are separate Human classes; Human and Zombie are disjoint in one snapshot. Model conversion as a state transition rather than giving one individual inconsistent current types. Return JSON matching ontologies/v1.json and a change rationale. Never silently modify the approved lock.\n",
+    "03_implementation.txt": "You are implementing a declarative campaign policy for the Zombie Game ontology pipeline. Return only a JSON object with exactly candidate_id, ontology_version, policy, graph, and traceability. Do not return executable code or modify trusted engine.py, checks.py, requirements.json, ontology.py, or the lock. policy has rescue_goal, win_level, rescue_once, loss_precedence, and ten levels. Each level has integer level, zombies, and spawn_interval. Use levels 1 through 10; start with 3 zombies and strictly increase the count each level; use integer spawn intervals from 2 to 6 and never increase an interval. Rescue eight unique civilians, require survival, and declare victory only after clearing Level 10. Include example typed event participants in graph using types and links. Use the exact approved requirement to test mapping. Ground every policy decision in the supplied ontology and requirements. If these conflict, report the conflict instead of guessing.\n",
+    "04_review.txt": "Review the candidate against the supplied approved ontology, requirements, and trusted test specification. Check class consistency, event participants, cardinality, version alignment, complete traceability, ten level progression, monotonic difficulty, duplicate rescues, simultaneous death and final rescue, conversion accounting, deterministic replay, and failed tick atomicity. Return concrete requirement IDs, candidate paths, counterexamples, and minimal corrections. A favorable language model review never overrides a failed executable gate. Do not change acceptance tests to make the candidate pass.\n",
+    "05_repair.txt": "Repair only the candidate artifact below using the attached machine feedback. Preserve the approved ontology, requirement mapping, and unrelated policy values. Return the complete corrected JSON candidate. Explain each change separately, citing a failed gate or test ID. Do not weaken a test, edit a lock, add an undeclared class, or reinterpret a requirement. If the repair needs a semantic change, return a change request. At most three total candidates may be evaluated in one run.\n",
+    "06_change.txt": "Implement this approved request within the current ontology: increase zombie counts after Level 1 so each level adds three instead of two; retain ten levels, eight rescues, current spawn intervals, and survival rules. First list impacted requirements and fields. Return a replacement declarative candidate and the unchanged complete traceability mapping. Rerun all trusted tests. Any request to change the rescue goal or an ontology class requires a separate ontology revision and explicit baseline review before implementation.\n",
+    "07_naive_baseline.txt": "Make a small headless Zombie Game with ten increasingly difficult levels, civilian rescue, infection, shooting, save and load, and serial or threaded contact processing. Return a working implementation.\n",
+    "08_evidence.txt": "Summarize the actual saved pipeline runs. Provide each input artifact, gate result, failed requirement and test IDs, repair, final result, and release hash. Separate real AI authored artifacts from deliberately injected faults. Do not invent external model calls, response times, prices, sample sizes, or statistical significance. Explain which claims are logical guarantees under the trusted-controller assumptions and which are limited experimental observations.\n"
+  },
+  "method": "The current AI assistant authored the ontology, policy, repaired policy, harder policy, engine and checks during this conversation. CLI runs replay saved artifacts; they do not invoke an LLM.",
+  "model": "ChatGPT Codex assistant in this active conversation",
+  "model_identifier": "not independently exposed by runtime",
+  "prompt_status": "Templates document the major role instructions; they are not claimed to be independent API invocations. The original user assignment drives this active assistant session. live_repair_prompt.txt includes actual candidate and machine feedback.",
+  "record_type": "Artifact provenance written during this session, not a transcript of hidden API calls.",
+  "repair_change": "G07 requires Civilian target: target z01 replaced by c01.",
+  "repair_input": "candidates/wrong_target.json",
+  "repair_sequence": "After reading the actual G07 rejection in this conversation, the assistant changed the invalid target to c01 and saved live_repair_response.json. Subsequent CLI runs replay that response.",
+  "responses": {
+    "change": "candidates/harder.json",
+    "implementation": "candidates/accepted.json",
+    "ontology_proposal": "ontologies/v1.json",
+    "repair": "candidates/repaired.json"
+  }
+}

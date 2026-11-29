@@ -1,0 +1,119 @@
+{
+  "design": "paired deterministic fault injection; not naive model error rates",
+  "escaped": {
+    "escapes_behavior_only": 4,
+    "escapes_full": 0,
+    "escapes_no_gates": 9,
+    "escapes_static_only": 4
+  },
+  "mutant_count": 9,
+  "results": [
+    {
+      "escapes_behavior_only": false,
+      "escapes_full": false,
+      "escapes_no_gates": true,
+      "escapes_static_only": true,
+      "failed_tests": [
+        "T04"
+      ],
+      "fault": "death_after_victory",
+      "static_errors": []
+    },
+    {
+      "escapes_behavior_only": false,
+      "escapes_full": false,
+      "escapes_no_gates": true,
+      "escapes_static_only": true,
+      "failed_tests": [
+        "T03",
+        "T13"
+      ],
+      "fault": "duplicate_rescue",
+      "static_errors": []
+    },
+    {
+      "escapes_behavior_only": false,
+      "escapes_full": false,
+      "escapes_no_gates": true,
+      "escapes_static_only": true,
+      "failed_tests": [
+        "T01"
+      ],
+      "fault": "early_victory",
+      "static_errors": []
+    },
+    {
+      "escapes_behavior_only": false,
+      "escapes_full": false,
+      "escapes_no_gates": true,
+      "escapes_static_only": true,
+      "failed_tests": [
+        "T02"
+      ],
+      "fault": "flat_difficulty",
+      "static_errors": []
+    },
+    {
+      "escapes_behavior_only": false,
+      "escapes_full": false,
+      "escapes_no_gates": true,
+      "escapes_static_only": false,
+      "failed_tests": [
+        "T01",
+        "T11"
+      ],
+      "fault": "goal_drift",
+      "static_errors": [
+        "C04 rescue goal drifts from approved ontology"
+      ]
+    },
+    {
+      "escapes_behavior_only": true,
+      "escapes_full": false,
+      "escapes_no_gates": true,
+      "escapes_static_only": false,
+      "failed_tests": [],
+      "fault": "missing_participant",
+      "static_errors": [
+        "G06 rescue_example: target requires exactly one participant"
+      ]
+    },
+    {
+      "escapes_behavior_only": true,
+      "escapes_full": false,
+      "escapes_no_gates": true,
+      "escapes_static_only": false,
+      "failed_tests": [],
+      "fault": "unexpected_field",
+      "static_errors": [
+        "C01 candidate envelope requires exactly candidate_id, graph, ontology_version, policy, traceability"
+      ]
+    },
+    {
+      "escapes_behavior_only": true,
+      "escapes_full": false,
+      "escapes_no_gates": true,
+      "escapes_static_only": false,
+      "failed_tests": [],
+      "fault": "unknown_class",
+      "static_errors": [
+        "G01 c01: unknown or missing class",
+        "G05 infection_example: invalid range or missing node c01",
+        "G07 infection_example: target requires Civilian",
+        "G05 rescue_example: invalid range or missing node c01",
+        "G07 rescue_example: target requires Civilian"
+      ]
+    },
+    {
+      "escapes_behavior_only": true,
+      "escapes_full": false,
+      "escapes_no_gates": true,
+      "escapes_static_only": false,
+      "failed_tests": [],
+      "fault": "wrong_target",
+      "static_errors": [
+        "G07 rescue_example: target requires Civilian"
+      ]
+    }
+  ]
+}

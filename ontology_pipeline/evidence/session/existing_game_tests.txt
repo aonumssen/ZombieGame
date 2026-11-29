@@ -1,0 +1,26 @@
+COMMAND: python3 -m unittest discover -s zombie_game_stage3 -v
+EXIT STATUS: 0
+test_all_ten_levels_and_final_victory (test_campaign.CampaignTests.test_all_ten_levels_and_final_victory) ... ok
+test_checkpoint_round_trip_on_later_level_and_between_levels (test_campaign.CampaignTests.test_checkpoint_round_trip_on_later_level_and_between_levels) ... ok
+test_final_rescue_requires_survival (test_campaign.CampaignTests.test_final_rescue_requires_survival) ... ok
+test_later_levels_spawn_reinforcements_sooner (test_campaign.CampaignTests.test_later_levels_spawn_reinforcements_sooner) ... ok
+test_legacy_victory_loads_as_level_one_clear (test_campaign.CampaignTests.test_legacy_victory_loads_as_level_one_clear) ... ok
+test_loss_when_rescue_goal_becomes_impossible (test_campaign.CampaignTests.test_loss_when_rescue_goal_becomes_impossible) ... ok
+test_large_simulation_produces_metrics (test_stage2.Stage2Tests.test_large_simulation_produces_metrics) ... ok
+test_parallel_event_processing_matches_serial (test_stage2.Stage2Tests.test_parallel_event_processing_matches_serial) ... ok
+test_parallel_neighbor_finding_matches_serial (test_stage2.Stage2Tests.test_parallel_neighbor_finding_matches_serial) ... ok
+test_sqlite_store_persists_agents_events_and_metrics (test_stage2.Stage2Tests.test_sqlite_store_persists_agents_events_and_metrics) ... ok
+test_empty_and_same_kind_inputs (test_stage3.Stage3Tests.test_empty_and_same_kind_inputs) ... ok
+test_failed_step_can_be_retried (test_stage3.Stage3Tests.test_failed_step_can_be_retried) ... ok
+test_many_sources_match_stage2_serial_exactly (test_stage3.Stage3Tests.test_many_sources_match_stage2_serial_exactly) ... ok
+test_new_zombie_can_send_events_on_following_tick (test_stage3.Stage3Tests.test_new_zombie_can_send_events_on_following_tick) ... ok
+test_seeded_replay_and_sqlite_event_log (test_stage3.Stage3Tests.test_seeded_replay_and_sqlite_event_log) ... ok
+test_worker_error_does_not_commit_any_target (test_stage3.Stage3Tests.test_worker_error_does_not_commit_any_target) ... ok
+test_in_memory_store_round_trip (test_storage.StateStorageTests.test_in_memory_store_round_trip) ... ok
+test_json_file_store_round_trip (test_storage.StateStorageTests.test_json_file_store_round_trip) ... ok
+test_same_engine_can_use_periodic_json_checkpointing (test_storage.StateStorageTests.test_same_engine_can_use_periodic_json_checkpointing) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 0.377s
+
+OK
