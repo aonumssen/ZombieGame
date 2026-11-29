@@ -178,7 +178,7 @@ For a rejected proposal, which returns exit status 1:
 python3 ontology_pipeline/pipeline.py ontology_pipeline/candidates/early_victory.json --output ontology_pipeline/evidence/rejected_demo
 ```
 
-Submission repository: https://github.com/aonumssen/ZombieGame/tree/main/ontology_pipeline
+Submission repository: https://github.com/aonumssen/ZombieGame/tree/ontology-development-pipeline/ontology_pipeline
 
 The submitted folder includes source code, this report, the full prompts, raw candidates, both ontology revisions and their Turtle exports, frozen baseline hashes, requirement mappings, regression tests and intermediate demo outcomes. `evidence/manifest.json` records file hashes so a reviewer can identify the exact submitted artifacts. Local smoke-test timing will vary; the acceptance decisions and state hashes should reproduce with the same input artifacts.
 
