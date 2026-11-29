@@ -1,0 +1,7 @@
+Use requirements.json and the current ontology to propose the next version of the game's ontology.
+
+Include Thing, Agent, Human, Player, Civilian, Zombie, Event, RescueEvent, InfectionEvent, ShotEvent, Level and Campaign. Define their parent classes, classes that cannot overlap, and relationships with clear domains and ranges. State how many participants each event needs. Include campaign rules and competency questions.
+
+The main event rules are simple: a player rescues a civilian, a zombie infects a civilian, and a player shoots a zombie. Player and Civilian are separate kinds of Human. An individual cannot be both Human and Zombie in the same snapshot. Represent conversion as a change over time rather than assigning contradictory current types.
+
+Return JSON in the format used by ontologies/v1.json, followed by a short explanation of the changes. Do not change the saved approval lock.

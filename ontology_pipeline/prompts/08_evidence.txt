@@ -1,0 +1,5 @@
+Write up what happened in the saved pipeline runs.
+
+For each run, identify the input, check results, any failed requirement or test IDs, the repair and the final outcome. Include the release hash when a candidate was accepted.
+
+Clearly distinguish AI responses from faults added deliberately for testing. Use the recorded results; do not invent model calls, response times, costs, sample sizes or statistical claims. Explain which conclusions follow from the controller's design and assumptions, and which apply only to the examples that were tested.

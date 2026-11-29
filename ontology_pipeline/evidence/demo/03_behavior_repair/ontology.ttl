@@ -1,0 +1,46 @@
+@prefix z: <https://example.org/zombie#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+z:Ontology a owl:Ontology ; owl:versionInfo "1.0.0" .
+z:Agent a owl:Class .
+z:Agent rdfs:subClassOf z:Thing .
+z:Campaign a owl:Class .
+z:Campaign rdfs:subClassOf z:Thing .
+z:Civilian a owl:Class .
+z:Civilian rdfs:subClassOf z:Human .
+z:Event a owl:Class .
+z:Event rdfs:subClassOf z:Thing .
+z:Human a owl:Class .
+z:Human rdfs:subClassOf z:Agent .
+z:InfectionEvent a owl:Class .
+z:InfectionEvent rdfs:subClassOf z:Event .
+z:Level a owl:Class .
+z:Level rdfs:subClassOf z:Thing .
+z:Player a owl:Class .
+z:Player rdfs:subClassOf z:Human .
+z:RescueEvent a owl:Class .
+z:RescueEvent rdfs:subClassOf z:Event .
+z:ShotEvent a owl:Class .
+z:ShotEvent rdfs:subClassOf z:Event .
+z:Thing a owl:Class .
+z:Zombie a owl:Class .
+z:Zombie rdfs:subClassOf z:Agent .
+z:Human owl:disjointWith z:Zombie .
+z:Player owl:disjointWith z:Civilian .
+z:Agent owl:disjointWith z:Event .
+z:hasLevel a owl:ObjectProperty ; rdfs:domain z:Campaign ; rdfs:range z:Level .
+z:source a owl:ObjectProperty ; rdfs:domain z:Event ; rdfs:range z:Agent .
+z:target a owl:ObjectProperty ; rdfs:domain z:Event ; rdfs:range z:Agent .
+z:InfectionEvent rdfs:subClassOf [ a owl:Restriction ; owl:onProperty z:source ; owl:allValuesFrom z:Zombie ] .
+z:InfectionEvent rdfs:subClassOf [ a owl:Restriction ; owl:onProperty z:source ; owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ; owl:onClass z:Zombie ] .
+z:InfectionEvent rdfs:subClassOf [ a owl:Restriction ; owl:onProperty z:target ; owl:allValuesFrom z:Civilian ] .
+z:InfectionEvent rdfs:subClassOf [ a owl:Restriction ; owl:onProperty z:target ; owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ; owl:onClass z:Civilian ] .
+z:RescueEvent rdfs:subClassOf [ a owl:Restriction ; owl:onProperty z:source ; owl:allValuesFrom z:Player ] .
+z:RescueEvent rdfs:subClassOf [ a owl:Restriction ; owl:onProperty z:source ; owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ; owl:onClass z:Player ] .
+z:RescueEvent rdfs:subClassOf [ a owl:Restriction ; owl:onProperty z:target ; owl:allValuesFrom z:Civilian ] .
+z:RescueEvent rdfs:subClassOf [ a owl:Restriction ; owl:onProperty z:target ; owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ; owl:onClass z:Civilian ] .
+z:ShotEvent rdfs:subClassOf [ a owl:Restriction ; owl:onProperty z:source ; owl:allValuesFrom z:Player ] .
+z:ShotEvent rdfs:subClassOf [ a owl:Restriction ; owl:onProperty z:source ; owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ; owl:onClass z:Player ] .
+z:ShotEvent rdfs:subClassOf [ a owl:Restriction ; owl:onProperty z:target ; owl:allValuesFrom z:Zombie ] .
+z:ShotEvent rdfs:subClassOf [ a owl:Restriction ; owl:onProperty z:target ; owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ; owl:onClass z:Zombie ] .

@@ -1,0 +1,5 @@
+Check this candidate against the agreed ontology, requirements and test specification.
+
+Look for inconsistent classes, incorrect event participants or participant counts, a wrong ontology version, and missing requirement-to-test links. Check ten-level progression, increasing difficulty, duplicate rescues, simultaneous death and final rescue, conversion counts, repeatable results and whether a failed tick leaves state untouched.
+
+For each problem, name the requirement or check, identify the candidate field and give a concrete example of what goes wrong. Suggest the smallest correction that addresses it. Do not change the acceptance tests to make the candidate pass. A positive review cannot override a failed executable check.

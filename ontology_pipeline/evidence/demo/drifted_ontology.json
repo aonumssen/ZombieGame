@@ -1,0 +1,121 @@
+{
+  "campaign": {
+    "death_precedes_clearance": true,
+    "initial_civilians": 14,
+    "max_level": 10,
+    "rescue_goal": 9,
+    "rescue_precedes_infection": true,
+    "unique_rescue": true
+  },
+  "classes": {
+    "Agent": [
+      "Thing"
+    ],
+    "Campaign": [
+      "Thing"
+    ],
+    "Civilian": [
+      "Human"
+    ],
+    "Event": [
+      "Thing"
+    ],
+    "Human": [
+      "Agent"
+    ],
+    "InfectionEvent": [
+      "Event"
+    ],
+    "Level": [
+      "Thing"
+    ],
+    "Player": [
+      "Human"
+    ],
+    "RescueEvent": [
+      "Event"
+    ],
+    "ShotEvent": [
+      "Event"
+    ],
+    "Thing": [],
+    "Zombie": [
+      "Agent"
+    ]
+  },
+  "competency_questions": [
+    {
+      "answer": true,
+      "expected_type": "Human",
+      "given_type": "Civilian",
+      "id": "CQ01"
+    },
+    {
+      "answer": true,
+      "expected_type": "Agent",
+      "given_type": "Player",
+      "id": "CQ02"
+    },
+    {
+      "answer": false,
+      "expected_type": "Human",
+      "given_type": "Zombie",
+      "id": "CQ03"
+    },
+    {
+      "answer": false,
+      "expected_type": "Agent",
+      "given_type": "RescueEvent",
+      "id": "CQ04"
+    },
+    {
+      "answer": true,
+      "expected_type": "Event",
+      "given_type": "ShotEvent",
+      "id": "CQ05"
+    }
+  ],
+  "disjoint": [
+    [
+      "Human",
+      "Zombie"
+    ],
+    [
+      "Player",
+      "Civilian"
+    ],
+    [
+      "Agent",
+      "Event"
+    ]
+  ],
+  "events": {
+    "InfectionEvent": {
+      "source": "Zombie",
+      "target": "Civilian"
+    },
+    "RescueEvent": {
+      "source": "Player",
+      "target": "Civilian"
+    },
+    "ShotEvent": {
+      "source": "Player",
+      "target": "Zombie"
+    }
+  },
+  "properties": {
+    "hasLevel": {
+      "domain": "Campaign",
+      "range": "Level"
+    },
+    "source": {
+      "domain": "Event",
+      "range": "Agent"
+    },
+    "target": {
+      "domain": "Event",
+      "range": "Agent"
+    }
+  },
+  "version": "1.0.0"
+}

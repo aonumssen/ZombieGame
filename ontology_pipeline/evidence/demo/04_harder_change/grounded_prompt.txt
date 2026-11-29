@@ -1,0 +1,297 @@
+You are implementing a declarative campaign policy for the Zombie Game ontology pipeline. Return only a JSON object with exactly candidate_id, ontology_version, policy, graph, and traceability. Do not return executable code or modify trusted engine.py, checks.py, requirements.json, ontology.py, or the lock. policy has rescue_goal, win_level, rescue_once, loss_precedence, and ten levels. Each level has integer level, zombies, and spawn_interval. Use levels 1 through 10; start with 3 zombies and strictly increase the count each level; use integer spawn intervals from 2 to 6 and never increase an interval. Rescue eight unique civilians, require survival, and declare victory only after clearing Level 10. Include example typed event participants in graph using types and links. Use the exact approved requirement to test mapping. Ground every policy decision in the supplied ontology and requirements. If these conflict, report the conflict instead of guessing.
+
+APPROVED ONTOLOGY
+{
+  "campaign": {
+    "death_precedes_clearance": true,
+    "initial_civilians": 14,
+    "max_level": 10,
+    "rescue_goal": 8,
+    "rescue_precedes_infection": true,
+    "unique_rescue": true
+  },
+  "classes": {
+    "Agent": [
+      "Thing"
+    ],
+    "Campaign": [
+      "Thing"
+    ],
+    "Civilian": [
+      "Human"
+    ],
+    "Event": [
+      "Thing"
+    ],
+    "Human": [
+      "Agent"
+    ],
+    "InfectionEvent": [
+      "Event"
+    ],
+    "Level": [
+      "Thing"
+    ],
+    "Player": [
+      "Human"
+    ],
+    "RescueEvent": [
+      "Event"
+    ],
+    "ShotEvent": [
+      "Event"
+    ],
+    "Thing": [],
+    "Zombie": [
+      "Agent"
+    ]
+  },
+  "competency_questions": [
+    {
+      "answer": true,
+      "expected_type": "Human",
+      "given_type": "Civilian",
+      "id": "CQ01"
+    },
+    {
+      "answer": true,
+      "expected_type": "Agent",
+      "given_type": "Player",
+      "id": "CQ02"
+    },
+    {
+      "answer": false,
+      "expected_type": "Human",
+      "given_type": "Zombie",
+      "id": "CQ03"
+    },
+    {
+      "answer": false,
+      "expected_type": "Agent",
+      "given_type": "RescueEvent",
+      "id": "CQ04"
+    },
+    {
+      "answer": true,
+      "expected_type": "Event",
+      "given_type": "ShotEvent",
+      "id": "CQ05"
+    }
+  ],
+  "disjoint": [
+    [
+      "Human",
+      "Zombie"
+    ],
+    [
+      "Player",
+      "Civilian"
+    ],
+    [
+      "Agent",
+      "Event"
+    ]
+  ],
+  "events": {
+    "InfectionEvent": {
+      "source": "Zombie",
+      "target": "Civilian"
+    },
+    "RescueEvent": {
+      "source": "Player",
+      "target": "Civilian"
+    },
+    "ShotEvent": {
+      "source": "Player",
+      "target": "Zombie"
+    }
+  },
+  "properties": {
+    "hasLevel": {
+      "domain": "Campaign",
+      "range": "Level"
+    },
+    "source": {
+      "domain": "Event",
+      "range": "Agent"
+    },
+    "target": {
+      "domain": "Event",
+      "range": "Agent"
+    }
+  },
+  "version": "1.0.0"
+}
+REQUIREMENTS
+{
+  "assumptions": [
+    "Discrete 50 by 50 world; Manhattan distance; fixed ticks, not elapsed seconds.",
+    "Civilians are stationary; zombies pursue nearest active civilian or player with ID tie breaking.",
+    "One shot per tick, range six; one group damage of 25 per tick; contact adds 35 infection.",
+    "Rescue precedes civilian infection; player death precedes level clearance.",
+    "A conversion has a new zombie ID linked by an event; newly converted sources activate next tick.",
+    "This headless demonstration is separate from the existing real time Tkinter campaign."
+  ],
+  "project": "Outbreak Last Light",
+  "requirements": [
+    {
+      "checks": [
+        "T01",
+        "T11"
+      ],
+      "id": "R01",
+      "text": "Clear eight civilians per level and win only after Level 10"
+    },
+    {
+      "checks": [
+        "T02"
+      ],
+      "id": "R02",
+      "text": "Strictly increase zombie count and never slow reinforcements"
+    },
+    {
+      "checks": [
+        "T03",
+        "T13"
+      ],
+      "id": "R03",
+      "text": "Each civilian can be rescued only once"
+    },
+    {
+      "checks": [
+        "T04"
+      ],
+      "id": "R04",
+      "text": "Loss takes precedence over simultaneous final rescue"
+    },
+    {
+      "checks": [
+        "T05"
+      ],
+      "id": "R05",
+      "text": "Rescue precedes infection for the same civilian in a tick"
+    },
+    {
+      "checks": [
+        "T06",
+        "T13"
+      ],
+      "id": "R06",
+      "text": "Convert infected civilians once and conserve population accounting"
+    },
+    {
+      "checks": [
+        "T07"
+      ],
+      "id": "R07",
+      "text": "Shots remove at most one zombie within range"
+    },
+    {
+      "checks": [
+        "T08"
+      ],
+      "id": "R08",
+      "text": "Serial and threaded backends produce equal state and event order"
+    },
+    {
+      "checks": [
+        "T09"
+      ],
+      "id": "R09",
+      "text": "Failed work cannot partially commit a tick"
+    },
+    {
+      "checks": [
+        "T10"
+      ],
+      "id": "R10",
+      "text": "Checkpoints preserve deterministic continuation"
+    },
+    {
+      "checks": [
+        "T12"
+      ],
+      "id": "R11",
+      "text": "Stop when the rescue goal is impossible"
+    },
+    {
+      "checks": [
+        "G01",
+        "G02",
+        "G03",
+        "G04",
+        "G05",
+        "G06",
+        "G07"
+      ],
+      "id": "R12",
+      "text": "Use consistent named types and valid event participants"
+    },
+    {
+      "checks": [
+        "C02",
+        "C08",
+        "L01",
+        "L02",
+        "L03"
+      ],
+      "id": "R13",
+      "text": "No release without versioned ontology and complete traceability"
+    }
+  ]
+}
+REQUIRED TRACEABILITY
+{
+  "R01": [
+    "T01",
+    "T11"
+  ],
+  "R02": [
+    "T02"
+  ],
+  "R03": [
+    "T03",
+    "T13"
+  ],
+  "R04": [
+    "T04"
+  ],
+  "R05": [
+    "T05"
+  ],
+  "R06": [
+    "T06",
+    "T13"
+  ],
+  "R07": [
+    "T07"
+  ],
+  "R08": [
+    "T08"
+  ],
+  "R09": [
+    "T09"
+  ],
+  "R10": [
+    "T10"
+  ],
+  "R11": [
+    "T12"
+  ],
+  "R12": [
+    "G01",
+    "G02",
+    "G03",
+    "G04",
+    "G05",
+    "G06",
+    "G07"
+  ],
+  "R13": [
+    "C02",
+    "C08",
+    "L01",
+    "L02",
+    "L03"
+  ]
+}

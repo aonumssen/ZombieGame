@@ -1,0 +1,5 @@
+Fix the candidate below using the attached feedback.
+
+Keep the agreed ontology, requirement-to-test mapping and unrelated policy values unchanged. Return the complete corrected JSON candidate. Separately explain what you changed and cite the failed check or test ID that led to each correction.
+
+Do not weaken a test, edit the lock, add an undeclared class or change what a requirement means. If the fix needs a change to the agreed rules, explain that as a change request. A run allows at most three candidate attempts in total.

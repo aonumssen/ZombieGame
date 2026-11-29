@@ -1,0 +1,44 @@
+{
+  "accepted_proposal": [],
+  "competency_questions": [
+    {
+      "answer": true,
+      "expected_type": "Human",
+      "given_type": "Civilian",
+      "id": "CQ01"
+    },
+    {
+      "answer": true,
+      "expected_type": "Agent",
+      "given_type": "Player",
+      "id": "CQ02"
+    },
+    {
+      "answer": false,
+      "expected_type": "Human",
+      "given_type": "Zombie",
+      "id": "CQ03"
+    },
+    {
+      "answer": false,
+      "expected_type": "Agent",
+      "given_type": "RescueEvent",
+      "id": "CQ04"
+    },
+    {
+      "answer": true,
+      "expected_type": "Event",
+      "given_type": "ShotEvent",
+      "id": "CQ05"
+    }
+  ],
+  "inferred_civilian_types": [
+    "Agent",
+    "Civilian",
+    "Human",
+    "Thing"
+  ],
+  "rejected_proposal": [
+    "O03 unsatisfiable named class under ['Human', 'Zombie']"
+  ]
+}

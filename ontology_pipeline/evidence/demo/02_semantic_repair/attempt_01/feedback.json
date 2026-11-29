@@ -1,0 +1,9 @@
+{
+  "accepted": false,
+  "candidate_file": "wrong_target.json",
+  "candidate_sha256": "8f01d292d24ec889e4e4d6b1e9a9fd2d66f13efdb288e80442e3cab037216d52",
+  "number": 1,
+  "static_errors": [
+    "G07 rescue_example: target requires Civilian"
+  ]
+}

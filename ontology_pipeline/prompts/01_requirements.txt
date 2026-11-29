@@ -1,0 +1,5 @@
+Help me turn the Outbreak Last Light assignment and existing game rules into numbered requirements.
+
+Keep the ten-level campaign, eight rescues per level, increasing zombie counts, survival needed for victory, infection conversion, separate storage code and repeatable event processing. Point out cases where the order of events could change the result, such as dying during the final rescue.
+
+For each requirement, explain how to check it. List any assumptions or unanswered questions. Include competency questions that we can use to check the ontology. Do not write code yet. If a suggestion would change an agreed rule, identify it as a change request.
