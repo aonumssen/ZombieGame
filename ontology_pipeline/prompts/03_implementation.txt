@@ -1,1 +1,9 @@
-You are implementing a declarative campaign policy for the Zombie Game ontology pipeline. Return only a JSON object with exactly candidate_id, ontology_version, policy, graph, and traceability. Do not return executable code or modify trusted engine.py, checks.py, requirements.json, ontology.py, or the lock. policy has rescue_goal, win_level, rescue_once, loss_precedence, and ten levels. Each level has integer level, zombies, and spawn_interval. Use levels 1 through 10; start with 3 zombies and strictly increase the count each level; use integer spawn intervals from 2 to 6 and never increase an interval. Rescue eight unique civilians, require survival, and declare victory only after clearing Level 10. Include example typed event participants in graph using types and links. Use the exact approved requirement to test mapping. Ground every policy decision in the supplied ontology and requirements. If these conflict, report the conflict instead of guessing.
+Write a JSON campaign policy for the Zombie Game pipeline using the ontology and requirements below.
+
+Return only one JSON object with exactly these fields: candidate_id, ontology_version, policy, graph and traceability. This response is data, not executable code. Leave engine.py, checks.py, requirements.json, ontology.py and the lock unchanged.
+
+The policy must contain rescue_goal, win_level, rescue_once, loss_precedence and levels. Provide ten level records, numbered 1 through 10. Each record needs integer values for level, zombies and spawn_interval. Start with three zombies and increase the count at every level. Spawn intervals must be integers from two to six and must never increase between levels.
+
+Require eight unique civilian rescues per level. The player must survive, and victory comes only after clearing Level 10. In graph, include examples of all three event types with participants described by types and links. Copy the agreed requirement-to-test mapping exactly into traceability.
+
+Follow the supplied ontology and requirements when choosing values. If they conflict, stop and explain the conflict instead of guessing.

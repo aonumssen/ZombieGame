@@ -1,4 +1,4 @@
-"""Reproduce accepted, rejected, repaired, changed and ablated development runs."""
+"""Replay the examples and compare the results with checks removed."""
 import argparse
 from copy import deepcopy
 import hashlib
@@ -48,7 +48,7 @@ def main(output):
     write_json(preservation / "preservation.json", {"new_change_released": rejected["released"],
                "previous_release_unchanged": before == (preservation / "release.json").read_bytes(),
                "previous_release_sha256": hashlib.sha256(before).hexdigest()})
-    # Controlled fault injection: every configuration evaluates identical inputs.
+    # Use the same faulty proposals for each combination of checks.
     mutants = [p for p in sorted((ROOT / "candidates").glob("*.json")) if p.stem not in ("accepted", "repaired", "harder")]
     ablation = []
     for path in mutants:
@@ -62,7 +62,7 @@ def main(output):
     write_json(output / "ablation.json", {"design": "paired deterministic fault injection; not naive model error rates",
                "mutant_count": len(ablation), "results": ablation,
                "escaped": {k: sum(row[k] for row in ablation) for k in ("escapes_no_gates", "escapes_static_only", "escapes_behavior_only", "escapes_full")}})
-    # Concrete gameplay with actual runtime events, population changes and hashes.
+    # Save a gameplay tick with a rescue, a conversion and a successful shot.
     policy = read(ROOT / "candidates/accepted.json")["policy"]
     world = new_world(policy)
     world["civilians"][0].update(x=0, y=0)
@@ -80,7 +80,7 @@ def main(output):
     assert not errors, errors
     write_json(output / "gameplay.json", {"before": start, "after": world, "events": events,
                "runtime_graph": runtime_graph, "ontology_errors": errors, "state_sha256": digest(world)})
-    # Timings are a local controller smoke measurement, not model productivity.
+    # Time the local checks only; this does not measure AI response time.
     candidate = read(ROOT / "candidates/accepted.json")
     timings = []
     for _ in range(3):

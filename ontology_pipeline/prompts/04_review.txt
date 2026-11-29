@@ -1,1 +1,5 @@
-Review the candidate against the supplied approved ontology, requirements, and trusted test specification. Check class consistency, event participants, cardinality, version alignment, complete traceability, ten level progression, monotonic difficulty, duplicate rescues, simultaneous death and final rescue, conversion accounting, deterministic replay, and failed tick atomicity. Return concrete requirement IDs, candidate paths, counterexamples, and minimal corrections. A favorable language model review never overrides a failed executable gate. Do not change acceptance tests to make the candidate pass.
+Check this candidate against the agreed ontology, requirements and test specification.
+
+Look for inconsistent classes, incorrect event participants or participant counts, a wrong ontology version, and missing requirement-to-test links. Check ten-level progression, increasing difficulty, duplicate rescues, simultaneous death and final rescue, conversion counts, repeatable results and whether a failed tick leaves state untouched.
+
+For each problem, name the requirement or check, identify the candidate field and give a concrete example of what goes wrong. Suggest the smallest correction that addresses it. Do not change the acceptance tests to make the candidate pass. A positive review cannot override a failed executable check.

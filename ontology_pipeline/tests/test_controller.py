@@ -1,4 +1,4 @@
-"""Controller boundaries and real counterexamples, rather than implementation mirrors."""
+"""Test rejected proposals, repairs, release handling and the conversion bug."""
 from copy import deepcopy
 from pathlib import Path
 import sys

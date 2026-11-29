@@ -1,4 +1,4 @@
-"""A deliberately bounded ontology interpreter, not a complete OWL reasoner."""
+"""Checks the ontology rules used by this demo, with an OWL Turtle export."""
 import hashlib
 import json
 from pathlib import Path
@@ -57,7 +57,7 @@ def check_ontology(ontology):
 
 
 def validate_graph(graph, ontology):
-    """Closed-world named-instance checks with subclass inference and cardinality."""
+    """Check declared instances, including inherited types and event participants."""
     errors, types = [], {}
     for key, node in graph.items():
         declared = node.get("types", [])

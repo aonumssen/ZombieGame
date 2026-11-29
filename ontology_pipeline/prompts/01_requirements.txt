@@ -1,1 +1,5 @@
-You are the requirements analyst for Outbreak Last Light. Convert the assignment and existing game behavior into numbered requirements and competency questions. Preserve ten levels, eight rescues per level, increasing zombie counts, survival required for victory, infection conversion, storage separation, and deterministic event processing. Identify every ambiguous ordering rule. Return requirements, explicit assumptions, acceptance criteria, and unresolved questions. Do not write code. Flag a change to an approved rule as a change request.
+Help me turn the Outbreak Last Light assignment and existing game rules into numbered requirements.
+
+Keep the ten-level campaign, eight rescues per level, increasing zombie counts, survival needed for victory, infection conversion, separate storage code and repeatable event processing. Point out cases where the order of events could change the result, such as dying during the final rescue.
+
+For each requirement, explain how to check it. List any assumptions or unanswered questions. Include competency questions that we can use to check the ontology. Do not write code yet. If a suggestion would change an agreed rule, identify it as a change request.

@@ -1,4 +1,4 @@
-"""Trusted acceptance checks kept outside the AI candidate artifact."""
+"""Behavior checks that stay fixed while AI proposals are evaluated."""
 from copy import deepcopy
 from engine import new_world, tick, next_level, checkpoint, invariant_errors
 

@@ -1,4 +1,4 @@
-"""Fail-closed development controller for bounded AI-generated game policies."""
+"""Check AI campaign proposals before accepting them."""
 import argparse
 from datetime import datetime, timezone
 import json
@@ -72,7 +72,7 @@ def impact(previous, current):
     if previous is None:
         return {"changed_policy_fields": sorted(current), "required_tests": TEST_IDS}
     fields = sorted(key for key in current if current[key] != previous[key])
-    # This tiny framework reruns the full suite rather than trusting selective tests.
+    # The suite is small, so rerun it all after a policy change.
     return {"changed_policy_fields": fields, "required_tests": TEST_IDS}
 
 
@@ -127,7 +127,7 @@ def run(candidate_paths, output, *, ontology_path=None, max_attempts=3):
         if passed:
             payload = {"candidate": candidate, "candidate_sha256": digest(candidate),
                        "ontology_sha256": digest(ont), "requirements_sha256": report["requirements_sha256"]}
-            # Replace only after all gates pass; an earlier release survives failures.
+            # Keep the previous release until the new candidate passes every check.
             with tempfile.NamedTemporaryFile("w", dir=output, delete=False) as handle:
                 json.dump(payload, handle, indent=2, sort_keys=True)
                 handle.write("\n")

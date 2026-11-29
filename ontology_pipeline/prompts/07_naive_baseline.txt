@@ -1,1 +1,1 @@
-Make a small headless Zombie Game with ten increasingly difficult levels, civilian rescue, infection, shooting, save and load, and serial or threaded contact processing. Return a working implementation.
+Make a small Zombie Game that runs without a window. Give it ten increasingly difficult levels, civilian rescue, infection, shooting, save and load, and a choice of serial or threaded contact processing. Return a working implementation.

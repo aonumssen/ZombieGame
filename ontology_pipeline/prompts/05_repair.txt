@@ -1,1 +1,5 @@
-Repair only the candidate artifact below using the attached machine feedback. Preserve the approved ontology, requirement mapping, and unrelated policy values. Return the complete corrected JSON candidate. Explain each change separately, citing a failed gate or test ID. Do not weaken a test, edit a lock, add an undeclared class, or reinterpret a requirement. If the repair needs a semantic change, return a change request. At most three total candidates may be evaluated in one run.
+Fix the candidate below using the attached feedback.
+
+Keep the agreed ontology, requirement-to-test mapping and unrelated policy values unchanged. Return the complete corrected JSON candidate. Separately explain what you changed and cite the failed check or test ID that led to each correction.
+
+Do not weaken a test, edit the lock, add an undeclared class or change what a requirement means. If the fix needs a change to the agreed rules, explain that as a change request. A run allows at most three candidate attempts in total.

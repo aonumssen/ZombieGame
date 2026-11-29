@@ -7,9 +7,9 @@
       "sha256": "862263fa1f46c20f0d1e4dac5ffcc75abd55c08211b2c3864c5f8764b9d87793"
     },
     {
-      "bytes": 2619,
+      "bytes": 2712,
       "path": "README.md",
-      "sha256": "272c7b267e37933f7e17732d22d8cbde671c282a9a62ee5ded7dff5df1de360c"
+      "sha256": "1a3581413e58931d3d0d678dae68f797f282ccf6100efbeb49984b884bf1f0a5"
     },
     {
       "bytes": 2714,
@@ -74,32 +74,32 @@
     {
       "bytes": 5580,
       "path": "checks.py",
-      "sha256": "ec89aa1750d3283f3b9513dda6225628f742e31b3b27d4ee9ee6862663ea3562"
+      "sha256": "94b33c2fc82b90f22cb0e4bbb9d84cdcaae84f8c8b1fef492d5f237cf6d7cb15"
     },
     {
-      "bytes": 6110,
+      "bytes": 6072,
       "path": "demo.py",
-      "sha256": "bb92e73235be7b19c15cb4d2be00521a191dd0d10b46ad4befe8d38f47e5dc35"
+      "sha256": "cfd1655b09633d24fe451f4e0401a70383589388604ca0f046829cfe348a705a"
     },
     {
-      "bytes": 2845,
+      "bytes": 3235,
       "path": "docs/DEMO_GUIDE.md",
-      "sha256": "4e55e61950c2ffa95b94129d1df38f3f6c956b614b3ba44e3e4b34466fc381eb"
+      "sha256": "9952106d42d57861f9297035de1e861b74dac98a181c45672dcaf3c6a78e6038"
     },
     {
-      "bytes": 5210,
+      "bytes": 6151,
       "path": "docs/PROMPTS.md",
-      "sha256": "09712dec9d62c8359fa7c5e1160b3bf17276d1bff6204b2927b4e2caa12b7b80"
+      "sha256": "9a380a1f991ebea57f54ece0717949a10e0a40c4bc68aff8719dd5e716b0f6f8"
     },
     {
-      "bytes": 24035,
+      "bytes": 23963,
       "path": "docs/SUBMISSION.md",
-      "sha256": "cfc1b499348018b5dc05db8be04b29a69d8ac364a4454bc529ecb6980c1c3e24"
+      "sha256": "a71abb1d60b0fb176eea5316c1ced5c9dc01c0ae5bab80a6b3c26e93591d5dcd"
     },
     {
-      "bytes": 6339,
+      "bytes": 6283,
       "path": "engine.py",
-      "sha256": "62f2e12b008778c7ffec90574dd821726c13d5d70d6ef17f3a5fbaf39d33c98c"
+      "sha256": "ac677c9232e73dd6127dd63aeec719b987d18d649f2d8da73db7e84235e789af"
     },
     {
       "bytes": 2714,
@@ -412,54 +412,54 @@
       "sha256": "815be376a99bef00f8b5789493cf49ccbb580202ab5539f918d5a267f042fce1"
     },
     {
-      "bytes": 5528,
+      "bytes": 5526,
       "path": "ontology.py",
-      "sha256": "44f090923ef92f5963d991e471c3f224040c8cf1e1df647bb8fbae7f653fc3a2"
+      "sha256": "c616ea8802a3d7d2e1af3c1f2a8d347d8552c30283afa3defe1e534327ed42fe"
     },
     {
-      "bytes": 8095,
+      "bytes": 8047,
       "path": "pipeline.py",
-      "sha256": "f8758263bf715a7679c076b163543db778980b49959831aa929177d202e188d4"
+      "sha256": "c97802722a084c875c613b43c6eff7cc93cd99ec6b745d3d51964652a0ea9f54"
     },
     {
-      "bytes": 546,
+      "bytes": 656,
       "path": "prompts/01_requirements.txt",
-      "sha256": "e7b634b17ca538c3df08bfcc3b3c58accf0ae117c94e3ca2d321b38049d94e1a"
+      "sha256": "aae3ce71a66699c157791e54d7d446005c70d740ac8445a147d2da74becc8289"
     },
     {
-      "bytes": 800,
+      "bytes": 899,
       "path": "prompts/02_ontology.txt",
-      "sha256": "b3cd0f8268259e7a50335f11804e408f09641a7cdd52e9fc3efbfe4a494f9014"
+      "sha256": "50478d83ccaec8315fbae18993ab1070636c9df57ea1caec0fe0e44770bfcb00"
     },
     {
-      "bytes": 967,
+      "bytes": 1145,
       "path": "prompts/03_implementation.txt",
-      "sha256": "3265cf8f8df0fe24e6921a479a6f5a88eeef09b4e4e93b21ffb7909be1f1215e"
+      "sha256": "f61ce17de58ac7c430988006baae9fae6672e7b71af392f91c07a2c79764ec3c"
     },
     {
-      "bytes": 607,
+      "bytes": 734,
       "path": "prompts/04_review.txt",
-      "sha256": "f7d826eec0075afd0c9548fc050915bba6d0f8020fc53280d4ecdaa8ccc17fe5"
+      "sha256": "c72fd54100c3928a28f4ba243ff294ec6c543c104bcb3aa340e320dfaa325545"
     },
     {
-      "bytes": 485,
+      "bytes": 530,
       "path": "prompts/05_repair.txt",
-      "sha256": "7f4684d6c30c6607112132c26b6b7e3a0e2764d757d9a0ecbe921361bec77219"
+      "sha256": "1773fdaa5e3895a0602a1cf298a85f0995e04e0c0a3f8c206b83a62c02f50c50"
     },
     {
-      "bytes": 529,
+      "bytes": 548,
       "path": "prompts/06_change.txt",
-      "sha256": "187a31d147b1842fd0149868d3a51924e7c5b469602bba9e533419b404170946"
+      "sha256": "954c918fc85d2aa815ce0247c77f2ceaee268023a03c2a3f388deb82f07ffad1"
     },
     {
-      "bytes": 203,
+      "bytes": 237,
       "path": "prompts/07_naive_baseline.txt",
-      "sha256": "d4ced83e16c8eaf553e08ac10fdae1eea3c5596d37a8f5badaeab32de2ff80cc"
+      "sha256": "0296f61bb7f6072c594bf2295cab74a9132e5bfba4dc26d682d91b0e83a55f7d"
     },
     {
-      "bytes": 465,
+      "bytes": 551,
       "path": "prompts/08_evidence.txt",
-      "sha256": "0c04b67b7c11b1e54d85ab213e8b5b71eef0475f6123f5378d9a6cf3cbd1586e"
+      "sha256": "c1465e365b60e1e48ca056dcfb515f70626679e8ff600539dafb0753520c1e39"
     },
     {
       "bytes": 2703,
@@ -472,9 +472,9 @@
       "sha256": "d559e8fe7337953805ed7a5fbe237dea0253ae49410089d263a9aecc565c4acf"
     },
     {
-      "bytes": 4920,
+      "bytes": 4911,
       "path": "tests/test_controller.py",
-      "sha256": "cab9d155c300dd82a17ce48fefb84aac444f19f019965abebb4bc380d67c9440"
+      "sha256": "0aafe1aeb9270b2461a3e2e47b09805fd9ed3b082e12468abf58601bac5549f5"
     },
     {
       "bytes": 484,
@@ -482,9 +482,9 @@
       "sha256": "6fbaf35029da113a4fa2f8408445c40779c259fce1cc7cbeb601e6f15dc634fe"
     },
     {
-      "bytes": 634,
+      "bytes": 631,
       "path": "verify_evidence.py",
-      "sha256": "8670f8e173727fb4e5b0dabb3f18fc1ee8a0c266dfca4e55d9c6cec266c3f077"
+      "sha256": "8fd46643501e417e4e14139748fe74150b9ebb722a8a245dc2144d8296fd5421"
     }
   ],
   "scope": "All submitted ontology_pipeline files except this manifest and generated bytecode."

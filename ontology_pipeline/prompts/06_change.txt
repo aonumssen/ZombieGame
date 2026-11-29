@@ -1,1 +1,5 @@
-Implement this approved request within the current ontology: increase zombie counts after Level 1 so each level adds three instead of two; retain ten levels, eight rescues, current spawn intervals, and survival rules. First list impacted requirements and fields. Return a replacement declarative candidate and the unchanged complete traceability mapping. Rerun all trusted tests. Any request to change the rescue goal or an ontology class requires a separate ontology revision and explicit baseline review before implementation.
+Make this agreed change to the campaign: keep three zombies on Level 1, then add three zombies per level instead of two.
+
+Keep ten levels, eight rescues per level, the current spawn intervals and the survival rules. First identify the requirements and fields affected. Then return a replacement JSON candidate with the complete, unchanged requirement-to-test mapping. Run all the existing checks.
+
+Changing the rescue goal or an ontology class would need a separate ontology revision and review of the starting specification before implementation.

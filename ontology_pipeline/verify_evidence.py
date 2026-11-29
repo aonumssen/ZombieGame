@@ -1,4 +1,4 @@
-"""Check the submitted files against the saved content manifest."""
+"""Check that submitted files still match their saved hashes."""
 import hashlib
 import json
 from pathlib import Path

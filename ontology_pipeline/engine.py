@@ -1,7 +1,7 @@
-"""Small deterministic simulation used to develop and test campaign policies.
+"""A small simulation for checking proposed campaign rules.
 
-AI output is declarative JSON, never executable Python. Integer contact events
-are processed from a snapshot; one caller commits after every worker succeeds.
+The AI supplies JSON settings. Contacts use a saved snapshot, and the caller
+applies the results only after every worker succeeds.
 """
 from concurrent.futures import ThreadPoolExecutor
 from copy import deepcopy
@@ -41,7 +41,7 @@ def tick(world, policy, *, move=(0, 0), shoot=None, backend="serial", fault=Fals
                 out["killed"] += 1
                 events.append({"kind": "ShotEvent", "source": "player", "target": shoot})
                 break
-    # Pursuit is deterministic; a seed controls stable lateral offset at spawn.
+    # Break target ties by ID so repeated runs follow the same path.
     for zombie in out["zombies"]:
         targets = [("player", px, py)] + [(c["id"], c["x"], c["y"]) for c in out["civilians"] if c["status"] == "active"]
         _, tx, ty = min(targets, key=lambda t: (abs(t[1] - zombie["x"]) + abs(t[2] - zombie["y"]), t[0]))
