@@ -7,9 +7,9 @@
       "sha256": "862263fa1f46c20f0d1e4dac5ffcc75abd55c08211b2c3864c5f8764b9d87793"
     },
     {
-      "bytes": 2712,
+      "bytes": 2728,
       "path": "README.md",
-      "sha256": "1a3581413e58931d3d0d678dae68f797f282ccf6100efbeb49984b884bf1f0a5"
+      "sha256": "dfffac7ae4f248b8b07a303f5896e0b0439bfd2b75a228e05a74b230e44851a5"
     },
     {
       "bytes": 2714,
@@ -82,19 +82,19 @@
       "sha256": "cfd1655b09633d24fe451f4e0401a70383589388604ca0f046829cfe348a705a"
     },
     {
-      "bytes": 3235,
+      "bytes": 3256,
       "path": "docs/DEMO_GUIDE.md",
-      "sha256": "9952106d42d57861f9297035de1e861b74dac98a181c45672dcaf3c6a78e6038"
+      "sha256": "bea3e6bb3566fbcebbc02c77c5f212b0a8be55747bb8bf4946d430e56915deec"
     },
     {
-      "bytes": 6151,
+      "bytes": 6167,
       "path": "docs/PROMPTS.md",
-      "sha256": "9a380a1f991ebea57f54ece0717949a10e0a40c4bc68aff8719dd5e716b0f6f8"
+      "sha256": "b02f28e5418379d7e780872c34db03b9387785ddd7e29371cabf06ca554be86c"
     },
     {
-      "bytes": 23963,
+      "bytes": 23979,
       "path": "docs/SUBMISSION.md",
-      "sha256": "a71abb1d60b0fb176eea5316c1ced5c9dc01c0ae5bab80a6b3c26e93591d5dcd"
+      "sha256": "4f3660542e556ffe06cf76c73747dcbcabe3e8f24ee8b10d9d24c06b031ab801"
     },
     {
       "bytes": 6283,

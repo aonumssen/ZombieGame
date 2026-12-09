@@ -1,4 +1,6 @@
-# Ontology guided development for Outbreak Last Light
+# Midterm #2
+
+**Ontology guided development for Outbreak Last Light**
 
 This folder adds a way to check AI suggestions before accepting changes to the Zombie Game. It includes a small simulation, an ontology that defines the game's concepts, and tests that check what actually happens during play.
 

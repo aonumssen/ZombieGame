@@ -1,4 +1,6 @@
-# Complete prompts for the Zombie Game pipeline
+# Midterm #2
+
+**Complete prompts for the Zombie Game pipeline**
 
 These prompts cover the main development tasks. They were edited for readability after the original demos. The saved session records and demo prompts remain unchanged, so they still show what was recorded during those runs.
 

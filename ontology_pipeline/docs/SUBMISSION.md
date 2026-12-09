@@ -1,4 +1,6 @@
-# Using ontology to guide AI development of the Zombie Game
+# Midterm #2
+
+**Using ontology to guide AI development of the Zombie Game**
 
 Anthony Numssen  
 CPS3100  

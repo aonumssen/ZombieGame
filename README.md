@@ -4,6 +4,19 @@ You're a responder trying to get civilians out of a city overrun by zombies. Tou
 
 Python project for CPS3100 by Anthony Numssen.
 
+## Midterm #2
+
+This assignment covers the AI development pipeline for the Zombie Game, including its ontology, design, prompts, code, tests, demos, and intermediate results.
+
+- [Report and pipeline design](https://github.com/aonumssen/ZombieGame/blob/ontology-development-pipeline/ontology_pipeline/docs/SUBMISSION.md)
+- [All major prompts](https://github.com/aonumssen/ZombieGame/blob/ontology-development-pipeline/ontology_pipeline/docs/PROMPTS.md)
+- [Demo walkthrough](https://github.com/aonumssen/ZombieGame/blob/ontology-development-pipeline/ontology_pipeline/docs/DEMO_GUIDE.md)
+- [Ontology versions](https://github.com/aonumssen/ZombieGame/tree/ontology-development-pipeline/ontology_pipeline/ontologies)
+- [Code and tests](https://github.com/aonumssen/ZombieGame/tree/ontology-development-pipeline/ontology_pipeline)
+- [Demo evidence and intermediate results](https://github.com/aonumssen/ZombieGame/tree/ontology-development-pipeline/ontology_pipeline/evidence)
+
+The complete Midterm #2 submission is on the `ontology-development-pipeline` branch, with [pull request #1](https://github.com/aonumssen/ZombieGame/pull/1) collecting the work.
+
 ## Play
 
 Open Terminal in the project folder (`ZombieGame-main` if you downloaded the GitHub ZIP) and run:

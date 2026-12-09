@@ -1,4 +1,6 @@
-# Walking through the development pipeline
+# Midterm #2
+
+**Demo walkthrough for the development pipeline**
 
 This takes about six minutes. Use Python 3.10 or newer and open Terminal in the repository root on the `ontology-development-pipeline` branch. You do not need extra packages or a new model response.
 
