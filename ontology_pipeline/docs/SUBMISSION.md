@@ -201,9 +201,9 @@ To try a new response, give a model the saved grounded prompt, save its JSON out
 
 ## 8 Running and reviewing the submission
 
-The work is available on the `ontology-development-pipeline` branch:
+The work is available on the `main` branch:
 
-https://github.com/aonumssen/ZombieGame/tree/ontology-development-pipeline/ontology_pipeline
+https://github.com/aonumssen/ZombieGame/tree/main/ontology_pipeline
 
 From that branch's repository root, run:
 

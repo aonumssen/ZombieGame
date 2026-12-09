@@ -2,7 +2,7 @@
 
 **Demo walkthrough for the development pipeline**
 
-This takes about six minutes. Use Python 3.10 or newer and open Terminal in the repository root on the `ontology-development-pipeline` branch. You do not need extra packages or a new model response.
+This takes about six minutes. Use Python 3.10 or newer and open Terminal in the repository root on the `main` branch. You do not need extra packages or a new model response.
 
 Except for the commands, file paths below are relative to `ontology_pipeline/`.
 

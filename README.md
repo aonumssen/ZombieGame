@@ -8,14 +8,14 @@ Python project for CPS3100 by Anthony Numssen.
 
 This assignment covers the AI development pipeline for the Zombie Game, including its ontology, design, prompts, code, tests, demos, and intermediate results.
 
-- [Report and pipeline design](https://github.com/aonumssen/ZombieGame/blob/ontology-development-pipeline/ontology_pipeline/docs/SUBMISSION.md)
-- [All major prompts](https://github.com/aonumssen/ZombieGame/blob/ontology-development-pipeline/ontology_pipeline/docs/PROMPTS.md)
-- [Demo walkthrough](https://github.com/aonumssen/ZombieGame/blob/ontology-development-pipeline/ontology_pipeline/docs/DEMO_GUIDE.md)
-- [Ontology versions](https://github.com/aonumssen/ZombieGame/tree/ontology-development-pipeline/ontology_pipeline/ontologies)
-- [Code and tests](https://github.com/aonumssen/ZombieGame/tree/ontology-development-pipeline/ontology_pipeline)
-- [Demo evidence and intermediate results](https://github.com/aonumssen/ZombieGame/tree/ontology-development-pipeline/ontology_pipeline/evidence)
+- [Report and pipeline design](ontology_pipeline/docs/SUBMISSION.md)
+- [All major prompts](ontology_pipeline/docs/PROMPTS.md)
+- [Demo walkthrough](ontology_pipeline/docs/DEMO_GUIDE.md)
+- [Ontology versions](ontology_pipeline/ontologies)
+- [Code and tests](ontology_pipeline)
+- [Demo evidence and intermediate results](ontology_pipeline/evidence)
 
-The complete Midterm #2 submission is on the `ontology-development-pipeline` branch, with [pull request #1](https://github.com/aonumssen/ZombieGame/pull/1) collecting the work.
+The complete Midterm #2 submission is in the [`ontology_pipeline/`](ontology_pipeline/) folder on the main branch.
 
 ## Play
 
