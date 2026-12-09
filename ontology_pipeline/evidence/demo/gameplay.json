@@ -1,0 +1,420 @@
+{
+  "after": {
+    "civilians": [
+      {
+        "id": "c00",
+        "infection": 0,
+        "status": "rescued",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "c01",
+        "infection": 100,
+        "status": "infected",
+        "x": 20,
+        "y": 20
+      },
+      {
+        "id": "c02",
+        "infection": 0,
+        "status": "active",
+        "x": 5,
+        "y": 4
+      },
+      {
+        "id": "c03",
+        "infection": 0,
+        "status": "active",
+        "x": 6,
+        "y": 4
+      },
+      {
+        "id": "c04",
+        "infection": 0,
+        "status": "active",
+        "x": 7,
+        "y": 4
+      },
+      {
+        "id": "c05",
+        "infection": 0,
+        "status": "active",
+        "x": 8,
+        "y": 4
+      },
+      {
+        "id": "c06",
+        "infection": 0,
+        "status": "active",
+        "x": 9,
+        "y": 4
+      },
+      {
+        "id": "c07",
+        "infection": 0,
+        "status": "active",
+        "x": 10,
+        "y": 4
+      },
+      {
+        "id": "c08",
+        "infection": 0,
+        "status": "active",
+        "x": 11,
+        "y": 4
+      },
+      {
+        "id": "c09",
+        "infection": 0,
+        "status": "active",
+        "x": 12,
+        "y": 4
+      },
+      {
+        "id": "c10",
+        "infection": 0,
+        "status": "active",
+        "x": 13,
+        "y": 4
+      },
+      {
+        "id": "c11",
+        "infection": 0,
+        "status": "active",
+        "x": 14,
+        "y": 4
+      },
+      {
+        "id": "c12",
+        "infection": 0,
+        "status": "active",
+        "x": 15,
+        "y": 4
+      },
+      {
+        "id": "c13",
+        "infection": 0,
+        "status": "active",
+        "x": 16,
+        "y": 4
+      }
+    ],
+    "converted": 1,
+    "health": 100,
+    "initial_civilians": 14,
+    "initial_zombies": 3,
+    "killed": 1,
+    "level": 1,
+    "player": [
+      0,
+      0
+    ],
+    "rescued": 1,
+    "seed": 7,
+    "spawned": 0,
+    "status": "running",
+    "tick": 1,
+    "zombies": [
+      {
+        "id": "z000",
+        "x": 20,
+        "y": 20
+      },
+      {
+        "id": "z002",
+        "x": 31,
+        "y": 30
+      },
+      {
+        "id": "converted_c01",
+        "x": 20,
+        "y": 20
+      }
+    ]
+  },
+  "before": {
+    "civilians": [
+      {
+        "id": "c00",
+        "infection": 0,
+        "status": "active",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "c01",
+        "infection": 99,
+        "status": "active",
+        "x": 20,
+        "y": 20
+      },
+      {
+        "id": "c02",
+        "infection": 0,
+        "status": "active",
+        "x": 5,
+        "y": 4
+      },
+      {
+        "id": "c03",
+        "infection": 0,
+        "status": "active",
+        "x": 6,
+        "y": 4
+      },
+      {
+        "id": "c04",
+        "infection": 0,
+        "status": "active",
+        "x": 7,
+        "y": 4
+      },
+      {
+        "id": "c05",
+        "infection": 0,
+        "status": "active",
+        "x": 8,
+        "y": 4
+      },
+      {
+        "id": "c06",
+        "infection": 0,
+        "status": "active",
+        "x": 9,
+        "y": 4
+      },
+      {
+        "id": "c07",
+        "infection": 0,
+        "status": "active",
+        "x": 10,
+        "y": 4
+      },
+      {
+        "id": "c08",
+        "infection": 0,
+        "status": "active",
+        "x": 11,
+        "y": 4
+      },
+      {
+        "id": "c09",
+        "infection": 0,
+        "status": "active",
+        "x": 12,
+        "y": 4
+      },
+      {
+        "id": "c10",
+        "infection": 0,
+        "status": "active",
+        "x": 13,
+        "y": 4
+      },
+      {
+        "id": "c11",
+        "infection": 0,
+        "status": "active",
+        "x": 14,
+        "y": 4
+      },
+      {
+        "id": "c12",
+        "infection": 0,
+        "status": "active",
+        "x": 15,
+        "y": 4
+      },
+      {
+        "id": "c13",
+        "infection": 0,
+        "status": "active",
+        "x": 16,
+        "y": 4
+      }
+    ],
+    "converted": 0,
+    "health": 100,
+    "initial_civilians": 14,
+    "initial_zombies": 3,
+    "killed": 0,
+    "level": 1,
+    "player": [
+      0,
+      0
+    ],
+    "rescued": 0,
+    "seed": 7,
+    "spawned": 0,
+    "status": "running",
+    "tick": 0,
+    "zombies": [
+      {
+        "id": "z000",
+        "x": 20,
+        "y": 20
+      },
+      {
+        "id": "z001",
+        "x": 3,
+        "y": 0
+      },
+      {
+        "id": "z002",
+        "x": 32,
+        "y": 30
+      }
+    ]
+  },
+  "events": [
+    {
+      "kind": "ShotEvent",
+      "source": "player",
+      "target": "z001"
+    },
+    {
+      "kind": "RescueEvent",
+      "source": "player",
+      "target": "c00"
+    },
+    {
+      "kind": "InfectionEvent",
+      "source": "z000",
+      "target": "c01"
+    }
+  ],
+  "ontology_errors": [],
+  "runtime_graph": {
+    "c00": {
+      "types": [
+        "Civilian"
+      ]
+    },
+    "c01": {
+      "types": [
+        "Civilian"
+      ]
+    },
+    "c02": {
+      "types": [
+        "Civilian"
+      ]
+    },
+    "c03": {
+      "types": [
+        "Civilian"
+      ]
+    },
+    "c04": {
+      "types": [
+        "Civilian"
+      ]
+    },
+    "c05": {
+      "types": [
+        "Civilian"
+      ]
+    },
+    "c06": {
+      "types": [
+        "Civilian"
+      ]
+    },
+    "c07": {
+      "types": [
+        "Civilian"
+      ]
+    },
+    "c08": {
+      "types": [
+        "Civilian"
+      ]
+    },
+    "c09": {
+      "types": [
+        "Civilian"
+      ]
+    },
+    "c10": {
+      "types": [
+        "Civilian"
+      ]
+    },
+    "c11": {
+      "types": [
+        "Civilian"
+      ]
+    },
+    "c12": {
+      "types": [
+        "Civilian"
+      ]
+    },
+    "c13": {
+      "types": [
+        "Civilian"
+      ]
+    },
+    "event_0": {
+      "links": {
+        "source": [
+          "player"
+        ],
+        "target": [
+          "z001"
+        ]
+      },
+      "types": [
+        "ShotEvent"
+      ]
+    },
+    "event_1": {
+      "links": {
+        "source": [
+          "player"
+        ],
+        "target": [
+          "c00"
+        ]
+      },
+      "types": [
+        "RescueEvent"
+      ]
+    },
+    "event_2": {
+      "links": {
+        "source": [
+          "z000"
+        ],
+        "target": [
+          "c01"
+        ]
+      },
+      "types": [
+        "InfectionEvent"
+      ]
+    },
+    "player": {
+      "types": [
+        "Player"
+      ]
+    },
+    "z000": {
+      "types": [
+        "Zombie"
+      ]
+    },
+    "z001": {
+      "types": [
+        "Zombie"
+      ]
+    },
+    "z002": {
+      "types": [
+        "Zombie"
+      ]
+    }
+  },
+  "state_sha256": "76d649bd49050e7281b0e5d92fdaf2dd74179b801156991f31103c26e6a549cc"
+}

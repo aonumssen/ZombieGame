@@ -1,0 +1,9 @@
+{
+  "accepted": false,
+  "candidate_file": "missing_participant.json",
+  "candidate_sha256": "9bbeeb5c6cefeb532e4d3648358d1571049724ded50d77b9b2ab6f650f601bb7",
+  "number": 3,
+  "static_errors": [
+    "G06 rescue_example: target requires exactly one participant"
+  ]
+}

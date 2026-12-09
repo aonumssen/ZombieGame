@@ -1,0 +1,5 @@
+Make this agreed change to the campaign: keep three zombies on Level 1, then add three zombies per level instead of two.
+
+Keep ten levels, eight rescues per level, the current spawn intervals and the survival rules. First identify the requirements and fields affected. Then return a replacement JSON candidate with the complete, unchanged requirement-to-test mapping. Run all the existing checks.
+
+Changing the rescue goal or an ontology class would need a separate ontology revision and review of the starting specification before implementation.

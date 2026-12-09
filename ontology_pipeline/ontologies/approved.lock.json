@@ -1,0 +1,8 @@
+{
+  "baseline_owner": "Repository maintainer",
+  "ontology_sha256": "a2055b88401699d7a3b2923f60310f8b7a058710f4fb915bc58f6526bd185a42",
+  "requirements_sha256": "3e00b4679a14c1236b3687ebe62a6ea8a290b9373b554ed40d40e92f023a213e",
+  "review_status": "AI authored baseline for user review; not a human approval signature",
+  "scope": "Hash pinning detects accidental drift, not malicious replacement of both baseline and lock.",
+  "traceability_sha256": "7721a0f515fba4f9aec1b207e345fe7c93ab3f176abe919abb142525fafe4fe7"
+}

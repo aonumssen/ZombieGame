@@ -1,0 +1,214 @@
+{
+  "attempts": [
+    {
+      "accepted": false,
+      "candidate_file": "early_victory.json",
+      "candidate_sha256": "2b9fffcdc0cac13606a068bbec40e89ff40a83418dade0c6b7dbb967b5b75946",
+      "impact": {
+        "changed_policy_fields": [
+          "win_level"
+        ],
+        "required_tests": [
+          "T01",
+          "T02",
+          "T03",
+          "T04",
+          "T05",
+          "T06",
+          "T07",
+          "T08",
+          "T09",
+          "T10",
+          "T11",
+          "T12",
+          "T13"
+        ]
+      },
+      "number": 1,
+      "static_errors": [],
+      "tests": [
+        {
+          "detail": "AssertionError: level 9: won",
+          "id": "T01",
+          "name": "ten level campaign",
+          "passed": false
+        },
+        {
+          "id": "T02",
+          "name": "increasing difficulty",
+          "passed": true
+        },
+        {
+          "id": "T03",
+          "name": "rescue exactly once",
+          "passed": true
+        },
+        {
+          "id": "T04",
+          "name": "loss precedence",
+          "passed": true
+        },
+        {
+          "id": "T05",
+          "name": "rescue priority",
+          "passed": true
+        },
+        {
+          "id": "T06",
+          "name": "infection conversion",
+          "passed": true
+        },
+        {
+          "id": "T07",
+          "name": "shoot range and accounting",
+          "passed": true
+        },
+        {
+          "id": "T08",
+          "name": "serial threaded replay",
+          "passed": true
+        },
+        {
+          "id": "T09",
+          "name": "failure atomicity",
+          "passed": true
+        },
+        {
+          "id": "T10",
+          "name": "checkpoint continuation",
+          "passed": true
+        },
+        {
+          "id": "T11",
+          "name": "terminal freeze",
+          "passed": true
+        },
+        {
+          "id": "T12",
+          "name": "impossible rescue loss",
+          "passed": true
+        },
+        {
+          "id": "T13",
+          "name": "50 seeded invariant runs",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "accepted": true,
+      "candidate_file": "repaired.json",
+      "candidate_sha256": "33e060b2dd7bead083efeda0987676d9e89e886c31cac8bbec2c1fdfa3bd6e10",
+      "impact": {
+        "changed_policy_fields": [
+          "win_level"
+        ],
+        "required_tests": [
+          "T01",
+          "T02",
+          "T03",
+          "T04",
+          "T05",
+          "T06",
+          "T07",
+          "T08",
+          "T09",
+          "T10",
+          "T11",
+          "T12",
+          "T13"
+        ]
+      },
+      "number": 2,
+      "static_errors": [],
+      "tests": [
+        {
+          "id": "T01",
+          "name": "ten level campaign",
+          "passed": true
+        },
+        {
+          "id": "T02",
+          "name": "increasing difficulty",
+          "passed": true
+        },
+        {
+          "id": "T03",
+          "name": "rescue exactly once",
+          "passed": true
+        },
+        {
+          "id": "T04",
+          "name": "loss precedence",
+          "passed": true
+        },
+        {
+          "id": "T05",
+          "name": "rescue priority",
+          "passed": true
+        },
+        {
+          "id": "T06",
+          "name": "infection conversion",
+          "passed": true
+        },
+        {
+          "id": "T07",
+          "name": "shoot range and accounting",
+          "passed": true
+        },
+        {
+          "id": "T08",
+          "name": "serial threaded replay",
+          "passed": true
+        },
+        {
+          "id": "T09",
+          "name": "failure atomicity",
+          "passed": true
+        },
+        {
+          "id": "T10",
+          "name": "checkpoint continuation",
+          "passed": true
+        },
+        {
+          "id": "T11",
+          "name": "terminal freeze",
+          "passed": true
+        },
+        {
+          "id": "T12",
+          "name": "impossible rescue loss",
+          "passed": true
+        },
+        {
+          "id": "T13",
+          "name": "50 seeded invariant runs",
+          "passed": true
+        }
+      ]
+    }
+  ],
+  "finished_utc": "2026-11-29T00:24:55.834166+00:00",
+  "ontology_sha256": "a2055b88401699d7a3b2923f60310f8b7a058710f4fb915bc58f6526bd185a42",
+  "release_sha256": "7a794817f79355cc6338c5a54dfe2efd0a33b9fe61a57ed17f6857e3f4596e77",
+  "released": true,
+  "requirements_sha256": "3e00b4679a14c1236b3687ebe62a6ea8a290b9373b554ed40d40e92f023a213e",
+  "retry_budget": 3,
+  "started_utc": "2026-11-29T00:24:55.575818+00:00",
+  "steps": [
+    "capture requirements",
+    "resolve competency questions",
+    "propose ontology",
+    "validate and verify frozen ontology",
+    "validate requirement traceability",
+    "compile grounded prompt",
+    "ingest AI proposal",
+    "check structure and ontology",
+    "execute behavioral checks",
+    "return feedback and bound retries",
+    "analyze change impact",
+    "publish accepted artifact and evidence"
+  ]
+}

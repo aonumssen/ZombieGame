@@ -1,0 +1,12 @@
+{
+  "observed_failure": "ValueError: min() iterable argument is empty",
+  "cause": "Source selection excluded every converted_ zombie, including zombies converted in prior ticks.",
+  "failing_regression": "test_prior_tick_conversions_can_infect_next_tick",
+  "initial_controller_suite": {
+    "tests": 12,
+    "failures": 3,
+    "errors": 2
+  },
+  "repair": "Freeze contact_zombies before applying conversions; compute contacts and select their sources from the same snapshot.",
+  "classification": "Real AI authored development defect observed in this session, not an injected ablation mutant."
+}
