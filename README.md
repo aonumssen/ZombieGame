@@ -8,14 +8,14 @@ Python project for CPS3100 by Anthony Numssen.
 
 This assignment covers the AI development pipeline for the Zombie Game, including its ontology, design, prompts, code, tests, demos, and intermediate results.
 
-- [Report and pipeline design](ontology_pipeline/docs/SUBMISSION.md)
-- [All major prompts](ontology_pipeline/docs/PROMPTS.md)
-- [Demo walkthrough](ontology_pipeline/docs/DEMO_GUIDE.md)
-- [Ontology versions](ontology_pipeline/ontologies)
-- [Code and tests](ontology_pipeline)
-- [Demo evidence and intermediate results](ontology_pipeline/evidence)
+- [Report and pipeline design](midterm2/docs/SUBMISSION.md)
+- [All major prompts](midterm2/docs/PROMPTS.md)
+- [Demo walkthrough](midterm2/docs/DEMO_GUIDE.md)
+- [Ontology versions](midterm2/ontologies)
+- [Code and tests](midterm2)
+- [Demo evidence and intermediate results](midterm2/evidence)
 
-The complete Midterm #2 submission is in the [`ontology_pipeline/`](ontology_pipeline/) folder on the main branch.
+The complete Midterm #2 submission is in the [`midterm2/`](midterm2/) folder on the main branch.
 
 ## Play
 

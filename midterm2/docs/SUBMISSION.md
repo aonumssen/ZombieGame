@@ -12,7 +12,7 @@ The goal is to make AI development easier to follow and verify. A suggestion tha
 
 ## 1 The game used for the demos
 
-The existing game already has a playable ten-level campaign and parallel event processing from Stage 3. I kept this assignment's demo in a separate folder, `ontology_pipeline/`, so its development steps can be reproduced without opening the desktop game. Its policies have not been added to the desktop interface.
+The existing game already has a playable ten-level campaign and parallel event processing from Stage 3. I kept this assignment's demo in a separate folder, `midterm2/`, so its development steps can be reproduced without opening the desktop game. Its policies have not been added to the desktop interface.
 
 The smaller simulation still has fourteen civilians, a player, pursuing zombies, rescue, infection, shooting and reinforcements. It also supports checkpoints and serial or threaded contact processing. The player needs eight rescues to clear each level and must survive Level 10 to win. Starting zombie counts follow `3 + 2 * (level - 1)`, which gives three zombies on Level 1 and twenty-one on Level 10. One demo changes the increase from two to three zombies per level.
 
@@ -152,7 +152,7 @@ There is a cost to setting up and maintaining these checks. Three local validati
 
 ## 5 Demos and actual outcomes
 
-Run `python3 ontology_pipeline/demo.py` from the repository root to reproduce the saved scenarios. The replay needs no API key or additional model call. Each run saves the candidate it checked and the feedback it returned.
+Run `python3 midterm2/demo.py` from the repository root to reproduce the saved scenarios. The replay needs no API key or additional model call. Each run saves the candidate it checked and the feedback it returned.
 
 | Demo | What happened |
 | --- | --- |
@@ -203,13 +203,13 @@ To try a new response, give a model the saved grounded prompt, save its JSON out
 
 The work is available on the `main` branch:
 
-https://github.com/aonumssen/ZombieGame/tree/main/ontology_pipeline
+https://github.com/aonumssen/ZombieGame/tree/main/midterm2
 
 From that branch's repository root, run:
 
 ```bash
-python3 ontology_pipeline/demo.py
-python3 -m unittest discover -s ontology_pipeline/tests -v
+python3 midterm2/demo.py
+python3 -m unittest discover -s midterm2/tests -v
 python3 -m unittest discover -v
 ```
 
@@ -218,13 +218,13 @@ The final command runs the existing game tests at the repository root. In the lo
 To show a rejected rescue target followed by its repair:
 
 ```bash
-python3 ontology_pipeline/pipeline.py ontology_pipeline/candidates/wrong_target.json ontology_pipeline/candidates/repaired.json --output ontology_pipeline/evidence/class_demo
+python3 midterm2/pipeline.py midterm2/candidates/wrong_target.json midterm2/candidates/repaired.json --output midterm2/evidence/class_demo
 ```
 
 To show early victory being rejected, with exit status 1:
 
 ```bash
-python3 ontology_pipeline/pipeline.py ontology_pipeline/candidates/early_victory.json --output ontology_pipeline/evidence/rejected_demo
+python3 midterm2/pipeline.py midterm2/candidates/early_victory.json --output midterm2/evidence/rejected_demo
 ```
 
 The folder includes the source, report, complete prompts, candidates, ontology versions, Turtle exports, requirement mappings and intermediate results. `evidence/manifest.json` records the submitted file hashes. Timings will vary across machines, but the acceptance decisions and state hashes should reproduce with the same inputs.

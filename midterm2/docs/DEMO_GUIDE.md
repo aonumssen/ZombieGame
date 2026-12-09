@@ -4,13 +4,13 @@
 
 This takes about six minutes. Use Python 3.10 or newer and open Terminal in the repository root on the `main` branch. You do not need extra packages or a new model response.
 
-Except for the commands, file paths below are relative to `ontology_pipeline/`.
+Except for the commands, file paths below are relative to `midterm2/`.
 
 1. Open `ontologies/v0_rejected.json`. Civilian inherits from both Human and Zombie, which contradicts the rule that they cannot describe the same current individual. Compare it with the corrected hierarchy in `ontologies/v1.json`.
 2. Run the demos:
 
    ```bash
-   python3 ontology_pipeline/demo.py
+   python3 midterm2/demo.py
    ```
 
 3. Open `evidence/demo/ontology_review.json`. Show why the invalid ontology failed and how Civilian is also recognized as Human, Agent and Thing.
@@ -24,13 +24,13 @@ Except for the commands, file paths below are relative to `ontology_pipeline/`.
 11. Run the controller tests:
 
     ```bash
-    python3 -m unittest discover -s ontology_pipeline/tests -v
+    python3 -m unittest discover -s midterm2/tests -v
     ```
 
 To try a new AI response, copy a run's `grounded_prompt.txt` into an available model. Save only its JSON response in a new file, then run:
 
 ```bash
-python3 ontology_pipeline/pipeline.py path/to/new_candidate.json --output ontology_pipeline/evidence/fresh_candidate
+python3 midterm2/pipeline.py path/to/new_candidate.json --output midterm2/evidence/fresh_candidate
 ```
 
 If it fails, give the model Prompt 05, the candidate and the feedback from `attempt_01/feedback.json`. Check the replacement against the same rules, with a limit of three attempts. If access or rate limits interrupt the work, save the evidence and notify Fanchao immediately. Leaving out demos requires his permission.

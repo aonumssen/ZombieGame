@@ -9,14 +9,14 @@ Start with the [report](docs/SUBMISSION.md), [complete prompts](docs/PROMPTS.md)
 Use Python 3.10 or newer. From the repository root, run:
 
 ```bash
-python3 ontology_pipeline/demo.py
-python3 -m unittest discover -s ontology_pipeline/tests -v
+python3 midterm2/demo.py
+python3 -m unittest discover -s midterm2/tests -v
 ```
 
 To see an invalid rescue target get rejected and then corrected:
 
 ```bash
-python3 ontology_pipeline/pipeline.py ontology_pipeline/candidates/wrong_target.json ontology_pipeline/candidates/repaired.json --output ontology_pipeline/evidence/my_repair
+python3 midterm2/pipeline.py midterm2/candidates/wrong_target.json midterm2/candidates/repaired.json --output midterm2/evidence/my_repair
 ```
 
 The first proposal tries to rescue a zombie. The second fixes the target, passes all thirteen behavior checks and produces `release.json`. A failed run returns exit status 1 and leaves any earlier accepted release in place.
